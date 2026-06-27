@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Saffron House is a modern Moroccan restaurant mockup with reservations, menu, gallery, and reviews."
+    />
+    <title>Saffron House | Modern Moroccan Dining</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="scroll-progress" aria-hidden="true" data-scroll-progress></div>
+    <div class="cursor-glow" aria-hidden="true" data-cursor-glow></div>
+
+    <header class="site-header" data-header>
+      <nav class="navbar" aria-label="Main navigation">
+        <a class="brand" href="#hero" aria-label="Saffron House home">
+          <span>Saffron</span> House
+        </a>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+          data-nav-toggle
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <ul class="nav-menu" id="nav-menu" data-nav-menu>
+          <li><a href="#about">About</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#reserve">Reserve</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="hero" aria-label="Saffron House introduction">
+        <div class="hero-overlay"></div>
+        <div class="hero-grain" aria-hidden="true"></div>
+        <div class="hero-spice hero-spice-one" aria-hidden="true"></div>
+        <div class="hero-spice hero-spice-two" aria-hidden="true"></div>
+        <div class="hero-spice hero-spice-three" aria-hidden="true"></div>
+        <div class="hero-content">
+          <p class="eyebrow reveal-on-load">Modern Moroccan Dining</p>
+          <h1 class="reveal-on-load">Saffron House</h1>
+          <p class="hero-tagline reveal-on-load">
+            Fire-kissed tagines, garden herbs, and candlelit hospitality in the
+            heart of the city.
+          </p>
+          <a class="button button-primary ripple-target reveal-on-load" href="#reserve">
+            Reserve a Table
+          </a>
+        </div>
+      </section>
+
+      <section class="section about-section reveal" id="about" data-stagger>
+        <div class="section-inner about-grid">
+          <div class="about-image image-frame">
+            <img
+              src="https://images.unsplash.com/photo-1559329007-40df8a9345d8?auto=format&fit=crop&w=1200&q=80"
+              alt="Warm restaurant dining room with tables set for dinner"
+            />
+          </div>
+          <div class="about-copy">
+            <p class="eyebrow">Our Story</p>
+            <h2>Moroccan warmth, shaped for modern evenings.</h2>
+            <p>
+              Saffron House brings the generous spirit of Casablanca kitchens to
+              a polished neighborhood dining room. Our menu moves from
+              slow-braised lamb and citrus salads to rosewater desserts, all
+              plated with a contemporary hand.
+            </p>
+            <p>
+              The room is intimate, the spices are layered, and every service is
+              paced for conversation.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section menu-section reveal" id="menu" data-stagger>
+        <div class="section-inner">
+          <div class="section-heading">
+            <p class="eyebrow">Seasonal Menu</p>
+            <h2>Composed with spice, smoke, and brightness.</h2>
+          </div>
+
+          <div class="menu-tabs" role="tablist" aria-label="Menu categories">
+            <button class="tab-button active" type="button" role="tab" aria-selected="true" data-category="starters">
+              Starters
+            </button>
+            <button class="tab-button" type="button" role="tab" aria-selected="false" data-category="mains">
+              Mains
+            </button>
+            <button class="tab-button" type="button" role="tab" aria-selected="false" data-category="desserts">
+              Desserts
+            </button>
+            <button class="tab-button" type="button" role="tab" aria-selected="false" data-category="drinks">
+              Drinks
+            </button>
+          </div>
+
+          <div class="menu-grid" data-menu-grid aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="section gallery-section reveal" id="gallery" data-stagger>
+        <div class="section-inner">
+          <div class="section-heading">
+            <p class="eyebrow">Gallery</p>
+            <h2>Textures of the table.</h2>
+          </div>
+
+          <div class="gallery-grid">
+            <button class="gallery-item" type="button" aria-label="Open gallery image of Moroccan meal">
+              <img
+                src="https://images.unsplash.com/photo-1541518763669-27fef04b14ea?auto=format&fit=crop&w=900&q=80"
+                alt="Colorful Moroccan dishes served family style"
+              />
+            </button>
+            <button class="gallery-item" type="button" aria-label="Open gallery image of plated couscous">
+              <img
+                src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=900&q=80"
+                alt="Elegant plate of couscous and vegetables"
+              />
+            </button>
+            <button class="gallery-item tall" type="button" aria-label="Open gallery image of restaurant interior">
+              <img
+                src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80"
+                alt="Stylish restaurant interior with pendant lights"
+              />
+            </button>
+            <button class="gallery-item" type="button" aria-label="Open gallery image of tea service">
+              <img
+                src="https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=900&q=80"
+                alt="Mint tea poured into patterned glasses"
+              />
+            </button>
+            <button class="gallery-item wide" type="button" aria-label="Open gallery image of dessert">
+              <img
+                src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=1200&q=80"
+                alt="Creamy dessert with fruit and flowers"
+              />
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="lightbox" aria-modal="true" role="dialog" aria-label="Gallery image preview" data-lightbox hidden>
+        <button class="lightbox-close" type="button" aria-label="Close gallery preview" data-lightbox-close>
+          &times;
+        </button>
+        <img src="" alt="" data-lightbox-image />
+      </section>
+
+      <section class="section reviews-section reveal" id="reviews" data-stagger>
+        <div class="section-inner reviews-layout">
+          <div class="section-heading">
+            <p class="eyebrow">Reviews</p>
+            <h2>Evenings guests remember.</h2>
+          </div>
+
+          <div class="testimonial-card" aria-live="polite">
+            <p class="quote" data-quote></p>
+            <div class="reviewer">
+              <span data-reviewer></span>
+              <small data-reviewer-role></small>
+            </div>
+            <div class="carousel-controls">
+              <button type="button" class="icon-button" aria-label="Previous review" data-prev-review>
+                &#8592;
+              </button>
+              <div class="dots" data-dots></div>
+              <button type="button" class="icon-button" aria-label="Next review" data-next-review>
+                &#8594;
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reserve-section reveal" id="reserve" data-stagger>
+        <div class="section-inner reserve-grid">
+          <div class="reservation-panel">
+            <p class="eyebrow">Reservations</p>
+            <h2>Save your table.</h2>
+            <form class="reservation-form" novalidate data-reservation-form>
+              <div class="form-row">
+                <label for="name">Name</label>
+                <input id="name" name="name" type="text" autocomplete="name" required />
+                <small class="error-message"></small>
+              </div>
+
+              <div class="form-split">
+                <div class="form-row">
+                  <label for="date">Date</label>
+                  <input id="date" name="date" type="date" required />
+                  <small class="error-message"></small>
+                </div>
+                <div class="form-row">
+                  <label for="time">Time</label>
+                  <input id="time" name="time" type="time" required />
+                  <small class="error-message"></small>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <label for="guests">Guests</label>
+                <select id="guests" name="guests" required>
+                  <option value="">Select party size</option>
+                  <option value="2">2 guests</option>
+                  <option value="3">3 guests</option>
+                  <option value="4">4 guests</option>
+                  <option value="5">5 guests</option>
+                  <option value="6">6 guests</option>
+                  <option value="7">7+ guests</option>
+                </select>
+                <small class="error-message"></small>
+              </div>
+
+              <div class="form-row">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="4" placeholder="Occasion, allergies, or seating preferences"></textarea>
+                <small class="error-message"></small>
+              </div>
+
+              <button class="button button-primary ripple-target" type="submit">
+                Request Reservation
+              </button>
+              <p class="form-status" role="status" data-form-status></p>
+            </form>
+          </div>
+
+          <aside class="contact-panel" aria-label="Restaurant contact information">
+            <div>
+              <p class="eyebrow">Visit</p>
+              <h3>21 Rue Atlas, Casablanca</h3>
+              <p>Open Tuesday to Sunday, 5:00 PM to 11:00 PM.</p>
+            </div>
+            <div class="map-placeholder" aria-label="Map placeholder">
+              <span>Map Placeholder</span>
+            </div>
+            <div class="contact-list">
+              <a href="tel:+15550140222">+1 (555) 014-0222</a>
+              <a href="mailto:hello@saffronhouse.example">hello@saffronhouse.example</a>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div>
+          <a class="brand footer-brand" href="#hero"><span>Saffron</span> House</a>
+          <p>Modern Moroccan dining for slow evenings and bright celebrations.</p>
+        </div>
+
+        <div>
+          <h3>Hours</h3>
+          <p>Tue-Thu: 5 PM - 10 PM</p>
+          <p>Fri-Sun: 5 PM - 11 PM</p>
+        </div>
+
+        <form class="newsletter-form" aria-label="Newsletter signup">
+          <label for="newsletter">Newsletter</label>
+          <div>
+            <input id="newsletter" type="email" placeholder="Email address" aria-label="Email address" />
+            <button class="button button-secondary ripple-target" type="submit">Join</button>
+          </div>
+        </form>
+
+        <div class="social-links" aria-label="Social media links">
+          <a href="#" aria-label="Instagram">Ig</a>
+          <a href="#" aria-label="Facebook">Fb</a>
+          <a href="#" aria-label="TikTok">Tk</a>
+        </div>
+      </div>
+      <p class="copyright">&copy; 2026 Saffron House. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
